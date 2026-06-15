@@ -4,20 +4,23 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Inter', 'sans-serif'],
-        display: ['Space Grotesk', 'sans-serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['"Space Grotesk"', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
       colors: {
-        midnight: '#0f0f1a',
-        steel: '#1a1a2e',
-        glow: '#a78bfa',
+        void: '#07070D',
+        panel: '#0D0E16',
+        edge: 'rgba(255, 255, 255, 0.08)',
+        soft: '#9B9DB1',
+        brand: {
+          violet: '#8B5CF6',
+          fuchsia: '#D946EF',
+          cyan: '#22D3EE',
+        },
       },
-      boxShadow: {
-        glow: '0 0 20px rgba(167, 139, 250, 0.6)',
-      },
-      borderRadius: {
-        xl: '1rem',
-        '2xl': '1.5rem',
+      letterSpacing: {
+        snug: '-0.03em',
       },
     },
   },
